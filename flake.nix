@@ -10,16 +10,16 @@
       systems = [ "x86_64-linux" "aarch64-linux" ];
       forAllSystems = nixpkgs.lib.genAttrs systems;
 
-      version = "unstable-2026-12-03";
+      version = "unstable-2026-12-09";
 
       sources = {
         x86_64-linux = {
           url = "https://installer.rootapp.com/installer/Linux/X64/Root.AppImage";
-          hash = "sha256-IP1qYUSHioJGAb8wvRFPtiGigTmUHF4QJut42jSEILQ=";
+          hash = "sha256-9Y9b9Lp600HYVfenVtwzWiA3aqSamwrrLm/BZYDCc+4=";
         };
         aarch64-linux = {
           url = "https://installer.rootapp.com/installer/Linux/Arm64/Root.AppImage";
-          hash = "sha256-2qdVcrice6+Q+s1y3Jvf8bUHBgB/KQMBgqzYidxzOmw=";
+          hash = "sha256-c0wEcLlcd8jjp2rD3YbwVR1ESTIZxODtDNfluXYn2No=";
         };
       };
 
